@@ -1,55 +1,67 @@
 username: AntaresBoy
-updatedAt: 2026-11-14T14:02:20.641Z
+updatedAt: 2026-11-25T14:28:42.840Z
 skills: {}
 interventions:
-  sessions: 5
+  sessions: 10
   interrupt: 0
   toolReject: 0
   correction: 0
-prompts: 10
+prompts: 22
 tokens:
-  input: 1378284
-  output: 5195
-  cacheRead: 0
+  input: 2756644
+  output: 10446
+  cacheRead: 11520
   cacheCreation: 0
 daily:
   2026-10-06:
-    sessionsEnded: 1
-    sessionsSucceeded: 1
-    promptTurns: 3
-    durationMs: 19886
+    sessionsEnded: 2
+    sessionsSucceeded: 2
+    promptTurns: 6
+    durationMs: 39772
     sessionsCorrected: 0
     pricedRequests: 0
     costMicros: 0
     cacheReadTokens: 0
-    cacheEligibleInputTokens: 1297466
+    cacheEligibleInputTokens: 2594932
   2026-10-18:
-    sessionsEnded: 1
-    sessionsSucceeded: 1
-    promptTurns: 3
-    durationMs: 6445
+    sessionsEnded: 2
+    sessionsSucceeded: 2
+    promptTurns: 6
+    durationMs: 12890
     sessionsCorrected: 0
     pricedRequests: 0
     costMicros: 0
     cacheReadTokens: 0
-    cacheEligibleInputTokens: 34286
+    cacheEligibleInputTokens: 68572
   2026-10-25:
-    sessionsEnded: 1
-    sessionsSucceeded: 1
-    promptTurns: 2
-    durationMs: 12212
+    sessionsEnded: 2
+    sessionsSucceeded: 2
+    promptTurns: 4
+    durationMs: 24424
     sessionsCorrected: 0
     pricedRequests: 0
     costMicros: 0
     cacheReadTokens: 0
-    cacheEligibleInputTokens: 34950
+    cacheEligibleInputTokens: 69900
   2026-11-14:
-    sessionsEnded: 1
-    sessionsSucceeded: 1
-    promptTurns: 1
-    durationMs: 1713
+    sessionsEnded: 2
+    sessionsSucceeded: 2
+    promptTurns: 3
+    durationMs: 9930
     sessionsCorrected: 0
     pricedRequests: 0
     costMicros: 0
-    cacheReadTokens: 0
-    cacheEligibleInputTokens: 11582
+    cacheReadTokens: 11520
+    cacheEligibleInputTokens: 34760
+attended:
+  interventions:
+    sessions: 1
+    interrupt: 0
+    toolReject: 0
+    correction: 0
+  prompts: 1
+  tokens:
+    input: 0
+    output: 0
+    cacheRead: 0
+    cacheCreation: 0
