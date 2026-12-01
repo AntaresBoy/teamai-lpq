@@ -1,16 +1,16 @@
 username: AntaresBoy
-updatedAt: 2026-11-25T14:28:42.840Z
+updatedAt: 2026-12-01T13:40:03.143Z
 skills: {}
 interventions:
-  sessions: 10
+  sessions: 11
   interrupt: 0
   toolReject: 0
   correction: 0
-prompts: 22
+prompts: 24
 tokens:
-  input: 2756644
-  output: 10446
-  cacheRead: 11520
+  input: 2799790
+  output: 10747
+  cacheRead: 23360
   cacheCreation: 0
 daily:
   2026-10-06:
@@ -53,15 +53,68 @@ daily:
     costMicros: 0
     cacheReadTokens: 11520
     cacheEligibleInputTokens: 34760
+  2026-11-25:
+    sessionsEnded: 1
+    sessionsSucceeded: 1
+    promptTurns: 1
+    durationMs: 5780
+    sessionsCorrected: 0
+    pricedRequests: 1
+    costMicros: 44650
+    cacheReadTokens: 64
+    cacheEligibleInputTokens: 31524
+    priceVersion: litellm-2026-10-31-b264711
+  2026-12-01:
+    sessionsEnded: 1
+    sessionsSucceeded: 1
+    promptTurns: 2
+    durationMs: 14571
+    sessionsCorrected: 0
+    pricedRequests: 2
+    costMicros: 20157
+    cacheReadTokens: 11776
+    cacheEligibleInputTokens: 23462
+    priceVersion: litellm-2026-10-31-b264711
 attended:
   interventions:
-    sessions: 1
+    sessions: 2
     interrupt: 0
     toolReject: 0
     correction: 0
-  prompts: 1
+  prompts: 3
   tokens:
-    input: 0
-    output: 0
-    cacheRead: 0
+    input: 43146
+    output: 301
+    cacheRead: 11840
     cacheCreation: 0
+  daily:
+    2026-11-25:
+      sessionsEnded: 1
+      sessionsSucceeded: 1
+      promptTurns: 1
+      durationMs: 5780
+      sessionsCorrected: 0
+      pricedRequests: 1
+      costMicros: 44650
+      cacheReadTokens: 64
+      cacheEligibleInputTokens: 31524
+      priceVersion: litellm-2026-10-31-b264711
+    2026-12-01:
+      sessionsEnded: 1
+      sessionsSucceeded: 1
+      promptTurns: 2
+      durationMs: 14571
+      sessionsCorrected: 0
+      pricedRequests: 2
+      costMicros: 20157
+      cacheReadTokens: 11776
+      cacheEligibleInputTokens: 23462
+      priceVersion: litellm-2026-10-31-b264711
+outcomes:
+  attended:
+    none:
+      sessions: 1
+      tokens:
+        input: 31460
+        output: 134
+      interventions: 0
