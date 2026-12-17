@@ -1,16 +1,16 @@
 username: AntaresBoy
-updatedAt: 2026-12-01T13:40:03.143Z
+updatedAt: 2026-12-17T13:36:08.955Z
 skills: {}
 interventions:
-  sessions: 11
+  sessions: 13
   interrupt: 0
   toolReject: 0
   correction: 0
-prompts: 24
+prompts: 29
 tokens:
-  input: 2799790
-  output: 10747
-  cacheRead: 23360
+  input: 2875902
+  output: 11136
+  cacheRead: 44096
   cacheCreation: 0
 daily:
   2026-10-06:
@@ -54,67 +54,111 @@ daily:
     cacheReadTokens: 11520
     cacheEligibleInputTokens: 34760
   2026-11-25:
+    sessionsEnded: 2
+    sessionsSucceeded: 2
+    promptTurns: 2
+    durationMs: 11560
+    sessionsCorrected: 0
+    pricedRequests: 2
+    costMicros: 89300
+    cacheReadTokens: 128
+    cacheEligibleInputTokens: 63048
+    priceVersion: litellm-2026-10-31-b264711
+  2026-12-01:
+    sessionsEnded: 2
+    sessionsSucceeded: 2
+    promptTurns: 6
+    durationMs: 42075
+    sessionsCorrected: 0
+    pricedRequests: 4
+    costMicros: 40314
+    cacheReadTokens: 25664
+    cacheEligibleInputTokens: 71215
+    priceVersion: litellm-2026-10-31-b264711
+  2026-12-09:
+    sessionsEnded: 0
+    sessionsSucceeded: 0
+    promptTurns: 0
+    durationMs: 0
+    sessionsCorrected: 0
+    pricedRequests: 1
+    costMicros: 16937
+    cacheReadTokens: 0
+    cacheEligibleInputTokens: 0
+    priceVersion: litellm-2026-10-31-b264711
+  2026-12-17:
     sessionsEnded: 1
     sessionsSucceeded: 1
     promptTurns: 1
-    durationMs: 5780
+    durationMs: 1621
     sessionsCorrected: 0
     pricedRequests: 1
-    costMicros: 44650
-    cacheReadTokens: 64
-    cacheEligibleInputTokens: 31524
-    priceVersion: litellm-2026-10-31-b264711
-  2026-12-01:
-    sessionsEnded: 1
-    sessionsSucceeded: 1
-    promptTurns: 2
-    durationMs: 14571
-    sessionsCorrected: 0
-    pricedRequests: 2
-    costMicros: 20157
-    cacheReadTokens: 11776
-    cacheEligibleInputTokens: 23462
+    costMicros: 14857
+    cacheReadTokens: 6784
+    cacheEligibleInputTokens: 17571
     priceVersion: litellm-2026-10-31-b264711
 attended:
   interventions:
-    sessions: 2
+    sessions: 4
     interrupt: 0
     toolReject: 0
     correction: 0
-  prompts: 3
+  prompts: 8
   tokens:
-    input: 43146
-    output: 301
-    cacheRead: 11840
+    input: 119258
+    output: 690
+    cacheRead: 32576
     cacheCreation: 0
   daily:
     2026-11-25:
+      sessionsEnded: 2
+      sessionsSucceeded: 2
+      promptTurns: 2
+      durationMs: 11560
+      sessionsCorrected: 0
+      pricedRequests: 2
+      costMicros: 89300
+      cacheReadTokens: 128
+      cacheEligibleInputTokens: 63048
+      priceVersion: litellm-2026-10-31-b264711
+    2026-12-01:
+      sessionsEnded: 2
+      sessionsSucceeded: 2
+      promptTurns: 6
+      durationMs: 42075
+      sessionsCorrected: 0
+      pricedRequests: 4
+      costMicros: 40314
+      cacheReadTokens: 25664
+      cacheEligibleInputTokens: 71215
+      priceVersion: litellm-2026-10-31-b264711
+    2026-12-09:
+      sessionsEnded: 0
+      sessionsSucceeded: 0
+      promptTurns: 0
+      durationMs: 0
+      sessionsCorrected: 0
+      pricedRequests: 1
+      costMicros: 16937
+      cacheReadTokens: 0
+      cacheEligibleInputTokens: 0
+      priceVersion: litellm-2026-10-31-b264711
+    2026-12-17:
       sessionsEnded: 1
       sessionsSucceeded: 1
       promptTurns: 1
-      durationMs: 5780
+      durationMs: 1621
       sessionsCorrected: 0
       pricedRequests: 1
-      costMicros: 44650
-      cacheReadTokens: 64
-      cacheEligibleInputTokens: 31524
-      priceVersion: litellm-2026-10-31-b264711
-    2026-12-01:
-      sessionsEnded: 1
-      sessionsSucceeded: 1
-      promptTurns: 2
-      durationMs: 14571
-      sessionsCorrected: 0
-      pricedRequests: 2
-      costMicros: 20157
-      cacheReadTokens: 11776
-      cacheEligibleInputTokens: 23462
+      costMicros: 14857
+      cacheReadTokens: 6784
+      cacheEligibleInputTokens: 17571
       priceVersion: litellm-2026-10-31-b264711
 outcomes:
   attended:
     none:
-      sessions: 1
+      sessions: 2
       tokens:
-        input: 31460
-        output: 134
+        input: 62920
+        output: 268
       interventions: 0
